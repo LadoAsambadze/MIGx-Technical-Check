@@ -10,7 +10,7 @@ Brief description of what the project does and its main purpose.
 
 ### Locally
 
-(Provide steps here if you support local setup — e.g., `npm install && npm start` or similar.)
+npm
 
 ### With Docker
 

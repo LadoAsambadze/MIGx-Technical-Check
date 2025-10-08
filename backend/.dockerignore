@@ -1,0 +1,8 @@
+# Ignore virtual environment and cache files
+venv/
+__pycache__/
+.ruff_cache/
+.vscode/
+
+# Ignore environment file (this will be handled by Docker Compose)
+.env
